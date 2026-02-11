@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Date Night Invitation</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      background-color: #fce4ec;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .ticket {
+      background: #fff0f5;
+      border: 3px dashed #ff69b4;
+      border-radius: 20px;
+      width: 350px;
+      padding: 30px;
+      text-align: center;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    .ticket h1 {
+      color: #ff1493;
+      margin-bottom: 10px;
+      font-size: 24px;
+    }
+
+    .ticket h2 {
+      color: #c71585;
+      margin: 10px 0;
+      font-size: 18px;
+    }
+
+    .ticket p {
+      margin: 8px 0;
+      color: #800080;
+      font-size: 16px;
+    }
+
+    .ticket .perks {
+      margin-top: 20px;
+      font-style: italic;
+      color: #ff69b4;
+    }
+  </style>
+</head>
+<body>
+  <div class="ticket">
+    <h1>💌 You're Invited! 💌</h1>
+    <h2>Event:</h2>
+    <p>Cozy Date Night – Binge Watching <strong>The Rookie</strong></p>
+    <h2>When:</h2>
+    <p>Tonight 🕖</p>
+    <h2>Where:</h2>
+    <p>Our Bed 🛏️</p>
+    <h2>Menu:</h2>
+    <p>Takeaway of your choice 🍕🍔🍣</p>
+    <p class="perks">Unlimited hugs, laughter & snuggles included 💞</p>
+  </div>
+</body>
+</html>
